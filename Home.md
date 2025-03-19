@@ -30,12 +30,12 @@ osintfox-api/
 ├── utils/
 │ └── safeFetch.js # Robust fetch with retry mechanism
 ├── services/
-│ ├── shodan.js # Shodan API integration
-│ ├── whoisxml.js # WhoisXML API integration
-│ ├── hunter.js # Hunter.io API integration
-│ ├── leakcheck.js # LeakCheck.io API integration
-│ ├── osintIndustries.js # OSINT Industries integration
-│ └── lampyre.js # Lampyre API integration (task-based)
+│ ├── sn.js # Shodan API integration
+│ ├── who.js # WhoisXML API integration
+│ ├── hunt.js # Hunter.io API integration
+│ ├── darknet.js # LeakCheck.io API integration
+│ ├── oi.js # OSINT Industries integration
+│ └── lam.js # Lampyre API integration (task-based)
 ├── server.js # Express server (Node.js alternative)
 └── worker.js # Cloudflare Worker script
 ```
